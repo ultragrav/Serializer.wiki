@@ -1,0 +1,2 @@
+# Getting Started
+* [Install](Install)
