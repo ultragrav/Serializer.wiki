@@ -1,4 +1,3 @@
-# Installation
 Serializer can run without any additional dependencies, however other libraries can be used for additional features.
 
 ## Basic Installation
