@@ -1,4 +1,3 @@
-# GravSerializer
 A quick overview of the available methods
 
 ## Reading/Writing Data
