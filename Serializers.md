@@ -11,6 +11,6 @@ Serializers stores all objects supported by serialization, by default it support
 * All Atomic classes
 * Anything that implements [GravSerializable](GravSerializable)
 
-* These objects support type parameters with any of the types listed above.
+\* These objects support type parameters with any of the types listed above.
 
 Note: For Enums and GravSerializable classes, the class name is stored, so moving/renaming classes will result in deserialization failure. For GravSerializable classes this can be resolved as described [here](GravSerializable#Remapping)
