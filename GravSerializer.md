@@ -12,7 +12,7 @@ Supported datatypes:
 
 Method names for reading and writing are in the form read<type>, write<type>, (e.g. readInt, writeInt)
 
-Note: int, long, float, and double support both big- and little-endian serialization by providing a boolean as the second argument. The default if big-endian.
+Note: int, long, float, and double support both big- and little-endian serialization by providing a boolean as the second argument. The default is big-endian.
 
 For any of the above types, and more, readObject and writeObject can be used, although it uses an additional byte to store object type.
 A list of types supported by read/writeObject can be found [here](Serializers)
