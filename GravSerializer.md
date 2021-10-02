@@ -8,7 +8,8 @@ Supported datatypes:
 * UUID
 * VarInt
 * BigInteger
-* Other serializers
+* Other serializer
+
 Method names for reading and writing are in the form read<type>, write<type>, (e.g. readInt, writeInt)
 
 Note: int, long, float, and double support both big- and little-endian serialization by providing a boolean as the second argument. The default if big-endian.
